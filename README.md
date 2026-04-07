@@ -1,0 +1,2 @@
+# AMPL
+AMPL_learning
